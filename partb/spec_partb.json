@@ -1,0 +1,13 @@
+{
+  "tokens": [
+    {"name": "WS",      "regex": "( |\t|\n)*", "skip": true},
+    {"name": "STRING",  "regex": "\"(<letter>|<digit>| |_|.|,|:|!|\\?|-)*\"|\"\""},
+    {"name": "FLOAT",   "regex": "<digit>*.<digit>*"},
+    {"name": "INT",     "regex": "<digit>*"},
+    {"name": "KEYWORD", "regex": "import|class|def|return|for|in|if|else|while"},
+    {"name": "IDENT",   "regex": "(<letter>|_|é|ï)|(<letter>|_|é|ï)(<letter>|<digit>|_|é|ï)*"},
+    {"name": "OP",      "regex": "==|!=|<=|>=|=|\\+|\\-|\\*|/|<|>|%"},
+    {"name": "PUNCT",   "regex": "\\(|\\)|[|]|{|}|,|.|:|;|!|\\?|'"},
+    {"name": "EMOJI",   "regex": "🚀|🎉|🐍|👍|👩‍💻"}
+  ]
+}

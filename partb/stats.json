@@ -1,0 +1,278 @@
+{
+  "minitok_classes": 9,
+  "minitok_emitted_classes": 8,
+  "minitok_dfa_states": 115,
+  "cl100k_vocab": 100277,
+  "sections": {
+    "code": {
+      "chars": 678,
+      "bytes": 678,
+      "minitok_tokens": 119,
+      "minitok_distinct": 48,
+      "minitok_by_type": {
+        "IDENT": 44,
+        "PUNCT": 39,
+        "OP": 16,
+        "KEYWORD": 9,
+        "INT": 8,
+        "FLOAT": 2,
+        "STRING": 1
+      },
+      "tiktoken_tokens": 177,
+      "tiktoken_distinct": 106,
+      "tiktoken_whitespace_only": 28
+    },
+    "prose": {
+      "chars": 1408,
+      "bytes": 1430,
+      "minitok_tokens": 253,
+      "minitok_distinct": 166,
+      "minitok_by_type": {
+        "IDENT": 214,
+        "PUNCT": 23,
+        "EMOJI": 5,
+        "KEYWORD": 4,
+        "INT": 4,
+        "FLOAT": 2,
+        "OP": 1
+      },
+      "tiktoken_tokens": 313,
+      "tiktoken_distinct": 213,
+      "tiktoken_whitespace_only": 7
+    },
+    "total": {
+      "chars": 2086,
+      "bytes": 2108,
+      "minitok_tokens": 372,
+      "minitok_distinct": 208,
+      "minitok_by_type": {
+        "IDENT": 258,
+        "PUNCT": 62,
+        "OP": 17,
+        "KEYWORD": 13,
+        "INT": 12,
+        "EMOJI": 5,
+        "FLOAT": 4,
+        "STRING": 1
+      },
+      "tiktoken_tokens": 490,
+      "tiktoken_distinct": 299,
+      "tiktoken_whitespace_only": 35
+    }
+  },
+  "encodings": {
+    "r50k_base": 619,
+    "cl100k_base": 490,
+    "o200k_base": 487
+  },
+  "cases": {
+    "rare words": [
+      {
+        "word": "floccinaucinihilipilification",
+        "minitok": "IDENT",
+        "cl100k": [
+          "' flo'",
+          "'cc'",
+          "'ina'",
+          "'uc'",
+          "'ini'",
+          "'hil'",
+          "'ip'",
+          "'il'",
+          "'ification'"
+        ],
+        "cl100k_count": 9
+      },
+      {
+        "word": "antidisestablishmentarianism",
+        "minitok": "IDENT",
+        "cl100k": [
+          "' ant'",
+          "'idis'",
+          "'establish'",
+          "'ment'",
+          "'arian'",
+          "'ism'"
+        ],
+        "cl100k_count": 6
+      },
+      {
+        "word": "café",
+        "minitok": "IDENT",
+        "cl100k": [
+          "' café'"
+        ],
+        "cl100k_count": 1
+      },
+      {
+        "word": "naïve",
+        "minitok": "IDENT",
+        "cl100k": [
+          "' naï'",
+          "'ve'"
+        ],
+        "cl100k_count": 2
+      }
+    ],
+    "long identifiers": [
+      {
+        "word": "compute_levenshtein_distance_matrix",
+        "minitok": "IDENT",
+        "cl100k": [
+          "' compute'",
+          "'_'",
+          "'lev'",
+          "'ens'",
+          "'hte'",
+          "'in'",
+          "'_distance'",
+          "'_matrix'"
+        ],
+        "cl100k_count": 8
+      },
+      {
+        "word": "MAX_RETRY_BACKOFF_MILLISECONDS",
+        "minitok": "IDENT",
+        "cl100k": [
+          "'MAX'",
+          "'_RETRY'",
+          "'_BACK'",
+          "'OFF'",
+          "'_M'",
+          "'ILLISECONDS'"
+        ],
+        "cl100k_count": 6
+      },
+      {
+        "word": "TokenBucketRateLimiter",
+        "minitok": "IDENT",
+        "cl100k": [
+          "' Token'",
+          "'Bucket'",
+          "'Rate'",
+          "'L'",
+          "'imiter'"
+        ],
+        "cl100k_count": 5
+      }
+    ],
+    "numbers": [
+      {
+        "word": "3.14159",
+        "minitok": "FLOAT",
+        "cl100k": [
+          "'3'",
+          "'.'",
+          "'141'",
+          "'59'"
+        ],
+        "cl100k_count": 4
+      },
+      {
+        "word": "1048576",
+        "minitok": "INT",
+        "cl100k": [
+          "'104'",
+          "'857'",
+          "'6'"
+        ],
+        "cl100k_count": 3
+      },
+      {
+        "word": "0.000271828",
+        "minitok": "FLOAT",
+        "cl100k": [
+          "'0'",
+          "'.'",
+          "'000'",
+          "'271'",
+          "'828'"
+        ],
+        "cl100k_count": 5
+      },
+      {
+        "word": "6.02214076",
+        "minitok": "FLOAT",
+        "cl100k": [
+          "'6'",
+          "'.'",
+          "'022'",
+          "'140'",
+          "'76'"
+        ],
+        "cl100k_count": 5
+      }
+    ],
+    "emoji": [
+      {
+        "word": "🚀",
+        "minitok": "EMOJI",
+        "cl100k": [
+          "b' \\xf0\\x9f'",
+          "b'\\x9a'",
+          "b'\\x80'"
+        ],
+        "cl100k_count": 3
+      },
+      {
+        "word": "🎉",
+        "minitok": "EMOJI",
+        "cl100k": [
+          "b' \\xf0\\x9f'",
+          "b'\\x8e'",
+          "b'\\x89'"
+        ],
+        "cl100k_count": 3
+      },
+      {
+        "word": "🐍",
+        "minitok": "EMOJI",
+        "cl100k": [
+          "b' \\xf0\\x9f'",
+          "b'\\x90'",
+          "b'\\x8d'"
+        ],
+        "cl100k_count": 3
+      },
+      {
+        "word": "👩‍💻",
+        "minitok": "EMOJI",
+        "cl100k": [
+          "b' \\xf0\\x9f\\x91'",
+          "b'\\xa9'",
+          "b'\\xe2\\x80'",
+          "b'\\x8d'",
+          "b'\\xf0\\x9f\\x92'",
+          "b'\\xbb'"
+        ],
+        "cl100k_count": 6
+      }
+    ],
+    "common words": [
+      {
+        "word": "the",
+        "minitok": "IDENT",
+        "cl100k": [
+          "' the'"
+        ],
+        "cl100k_count": 1
+      },
+      {
+        "word": "tokenizer",
+        "minitok": "IDENT",
+        "cl100k": [
+          "' tokenizer'"
+        ],
+        "cl100k_count": 1
+      },
+      {
+        "word": "language",
+        "minitok": "IDENT",
+        "cl100k": [
+          "' language'"
+        ],
+        "cl100k_count": 1
+      }
+    ]
+  }
+}
