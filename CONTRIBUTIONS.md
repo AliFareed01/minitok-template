@@ -1,21 +1,13 @@
 # Contribution Sheet — ITCS317 minitok Project
 
-**Required for pairs.** If you worked individually, delete the second row and
-write "Individual work" in the table below.
-
-## Team
-
-| Name | Student ID | GitHub username |
-|---|---|---|
-| <!-- full name --> | <!-- ID --> | <!-- @username --> |
-| <!-- full name --> | <!-- ID --> | <!-- @username --> |
+**Name:** Ali Fareed Mansoor
+**Student ID:** 202007740
+**GitHub username:** @Alifareed01
 
 ## Contributions
 
-Describe what each member actually did — be specific (parts, modules, tests,
-report sections). The shares must sum to 100%.
+Individual work
 
 | Member | Main contributions | Approx. share |
 |---|---|---|
-| <!-- name --> | <!-- e.g. A1 spec loader, A2 regex parser, CLI, report §comparison --> | <!-- % --> |
-| <!-- name --> | <!-- e.g. A3 determinization, A4 scanner, examples, report §theory --> | <!-- % --> |
+| Ali Fareed Mansoor | All of Part A (A1 spec loader, A2 regex parser, A3 determinization, A4 scanner), all of Part B, and the full report | 100% |

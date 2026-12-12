@@ -124,6 +124,8 @@ Partial bonus is not awarded; the gate is all-or-nothing.
   construction, scanner, BPE). Disclose any use in this README ("Tools used").
   Undisclosed/out-of-bounds use = misconduct. You may be asked to explain any
   part of your code in a short viva.
+- AI Tools Used
+I used Claude to explain the functions, show me how to build them and suggest videos to learn from. I also used it to make the graphs and DFA pictures, because Automatarium blocked my access. I used Jenni AI to help organize and word the report.
 
 ## Submission requirements
 1. **Fork + repo link:** fork created, **repo link on Blackboard**, and CI has
