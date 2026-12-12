@@ -45,6 +45,8 @@ import json
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from .regex_compiler import RegexSyntaxError, compile_regex
+
 
 class SpecError(ValueError):
     """Raised when a token specification is invalid."""
@@ -86,5 +88,48 @@ def load_spec(source: str | Path) -> TokenSpec:
     Returns a TokenSpec preserving the declared order (order defines
     priority for maximal-munch tie-breaking: earlier = higher priority).
     """
-    # TODO(PART A1): implement
-    raise NotImplementedError("load_spec is not implemented yet (Part A1)")
+    if isinstance(source, str) and source.lstrip().startswith("{"):
+        text = source
+    else:
+        try:
+            text = Path(source).read_text(encoding="utf-8")
+        except OSError as exc:
+            raise SpecError(f"cannot read spec file {source}: {exc}") from exc
+
+    try:
+        data = json.loads(text)
+    except json.JSONDecodeError as exc:
+        raise SpecError(f"malformed JSON: {exc}") from exc
+
+    if not isinstance(data, dict) or not isinstance(data.get("tokens"), list):
+        raise SpecError('spec must be a JSON object like {"tokens": [...]}')
+    if not data["tokens"]:
+        raise SpecError('"tokens" is empty: define at least one token class')
+
+    tokens: list[TokenClass] = []
+    for i, entry in enumerate(data["tokens"]):
+        if not isinstance(entry, dict):
+            raise SpecError(f"tokens[{i}]: must be an object")
+        name = entry.get("name")
+        regex = entry.get("regex")
+        skip = entry.get("skip", False)
+
+        if not isinstance(name, str) or not name:
+            raise SpecError(f"tokens[{i}]: missing token name")
+        if name in [t.name for t in tokens]:
+            raise SpecError(f"tokens[{i}]: duplicate token name {name!r}")
+        if not isinstance(regex, str) or regex == "":
+            raise SpecError(f"tokens[{i}] ({name}): regex is empty")
+        if not isinstance(skip, bool):
+            raise SpecError(f"tokens[{i}] ({name}): skip must be true or false")
+
+        try:
+            nfa = compile_regex(regex)
+        except RegexSyntaxError as exc:
+            raise SpecError(f"tokens[{i}] ({name}): invalid regex {regex!r}: {exc}") from exc
+        if nfa.simulate(""):
+            raise SpecError(f"tokens[{i}] ({name}): regex matches the empty string")
+
+        tokens.append(TokenClass(name, regex, skip))
+
+    return TokenSpec(tokens)
